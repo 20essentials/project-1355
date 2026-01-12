@@ -108,7 +108,7 @@ export function DataTable<TData, TValue>({
             table.getColumn('status')?.setFilterValue(value);
           }}
         >
-          <SelectTrigger className='w-[180px] ml-2'>
+          <SelectTrigger className='w-45 ml-2'>
             <SelectValue placeholder='Status - All' />
           </SelectTrigger>
           <SelectContent>
@@ -128,12 +128,6 @@ export function DataTable<TData, TValue>({
             className='ml-2'
             variant='destructive'
             onClick={() => {
-              /*  const ids = table.getSelectedRowModel().rows.map(row => {
-                return (row.original as Payment).clientName;
-              });
-
-              console.log(ids); */
-
               const selectedRows = table.getSelectedRowModel().rows;
 
               setTableData(prev =>
@@ -146,7 +140,6 @@ export function DataTable<TData, TValue>({
                 )
               );
 
-              // limpiamos la selección
               table.resetRowSelection();
             }}
           >

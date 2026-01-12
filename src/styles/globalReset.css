@@ -1,5 +1,5 @@
 :root {
-  --gradient: linear-gradient(to bottom, #00f, transparent);
+  --gradient: linear-gradient(to bottom, lime, transparent);
 }
 
 body {
@@ -11,6 +11,8 @@ body {
   width: 100%;
   overflow-x: hidden;
   display: flex;
+  flex-wrap: wrap;
+  place-content: center;
   /*  background-image: url('/assets/background.svg');
   background-size: contain; */
 }
@@ -43,14 +45,14 @@ body::-webkit-scrollbar-thumb {
   }
 }
 
-*,
+/* *,
 *::after,
 *::before {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
   -webkit-tap-highlight-color: transparent;
-}
+} */
 
 /***************************SI USO SHADCN COMENTO ESTO***************************/
 
