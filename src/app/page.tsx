@@ -9,6 +9,7 @@ async function fetchData() {
 
 export default async function Page() {
   const data = await fetchData();
+  console.log({data})
 
   return (
     <>
