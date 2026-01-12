@@ -4,10 +4,12 @@ const config: Config = {
   dictionaries: [names]
 };
 
+export type StatusEntity =  'pending' | 'processing' | 'success' | 'failed'
+
 export type Payment = {
   id: string;
   amount: number;
-  status: 'pending' | 'processing' | 'success' | 'failed';
+  status: StatusEntity;
   email: string;
   clientName: string;
 };

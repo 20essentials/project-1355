@@ -1,3 +1,4 @@
+[![Foto Preview](preview/spreedshet.avif)](https://project-1327.vercel.app/)
 [![Foto Preview](preview/project-1327.avif)](https://project-1327.vercel.app/)
 
 <div align="center" style="display: flex; justify-content: center;">
