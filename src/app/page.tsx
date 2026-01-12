@@ -1,17 +1,19 @@
 import { payments } from '@/app/data/payments.data';
 import { columns } from './columns';
 import { DataTableClient } from './data-table-client';
+import { Background } from '@/components/background';
 
 async function fetchData() {
   return payments;
 }
 
-export const metadata = {
-  title: 'Data Table'
-};
-
 export default async function Page() {
   const data = await fetchData();
 
-  return <DataTableClient columns={columns} data={data} />;
+  return (
+    <>
+      <Background />
+      <DataTableClient columns={columns} data={data} />
+    </>
+  );
 }
